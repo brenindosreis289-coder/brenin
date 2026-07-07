@@ -1,0 +1,17 @@
+{
+  "name": "apialmoxerifado",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "tsx watch src/start.tsx"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "tsx": "^4.23.0"
+  }
+}
